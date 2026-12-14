@@ -146,6 +146,7 @@ Once it's created, we can move Client-1 from Computers into the new folder
 
 ## What I Learned
 
+- Adapting when instructions are outdated. Azure had changed since the course was recorded, so some VM images and sizes in the guide were no longer available. I found current equivalents with similar memory and specs, and the lab still worked. On a help desk, documentation is often behind, and finding a working alternative is part of the job.
 - Placing a user in an OU named _ADMINS does not give them admin rights. Rights come from group membership, such as Domain Admins.
 - A client can join a domain only if its DNS points to the domain controller. That is why Client-1's DNS was set to DC-1's private IP beforehand.
 - After promotion, domain sign-ins use the DOMAIN\username format with a backslash, such as mydomain.com\labuser.
